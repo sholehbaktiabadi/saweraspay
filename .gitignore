@@ -1,0 +1,34 @@
+# Compiled binaries
+.claude
+/webhook-server
+/cmd/webhook-server/webhook-server
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Vendor (we keep deps in module cache)
+/vendor/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local environment overrides
+.env
+.env.local
+*.local
